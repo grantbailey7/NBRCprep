@@ -40,7 +40,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }))
 
   const blogPosts = await prisma.blogPost.findMany({
-    where: { status: 'PUBLISHED' },
+    where: { status: 'PUBLISHED', publishedAt: { lte: new Date() } },
     select: { slug: true, updatedAt: true },
   })
 

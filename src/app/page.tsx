@@ -172,7 +172,7 @@ export default async function HomePage() {
                 icon: '🎯',
                 title: 'Full Exams',
                 count: '18',
-                desc: '3 full-length simulations per division, timed to mirror the real NBRC exams. Pass with ≥90%.',
+                desc: '3 full-length simulations per division, timed for realistic exam-day practice. Pass with ≥90%.',
               },
               {
                 icon: '📊',
@@ -255,7 +255,7 @@ export default async function HomePage() {
               {
                 step: '03',
                 title: 'Simulate the real thing with Full Exams',
-                desc: 'Sit full-length timed simulations that mirror the actual NBRC format. Score ≥90% to earn a pass badge. See exactly what to study next.',
+                desc: 'Sit full-length timed practice exams built for exam-day stamina. Score ≥90% to earn a pass badge. See exactly what to study next.',
               },
               {
                 step: '04',

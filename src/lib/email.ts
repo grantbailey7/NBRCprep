@@ -239,7 +239,7 @@ export async function sendDripEmail4(email: string, name?: string | null) {
     ${li([
       '<strong style="color:#111;">400 original flashcards for TMC</strong> - written to test clinical judgment and application, not definitions',
       '<strong style="color:#111;">30 timed mini exams</strong> - 20 questions each, under real time pressure, with detailed explanations',
-      '<strong style="color:#111;">3 full-length exam simulations</strong> - matching the exact NBRC format, timed to the minute',
+      '<strong style="color:#111;">3 full-length exam simulations</strong> - timed to build exam-day stamina',
       '<strong style="color:#111;">Progress tracking</strong> - see your weak topics, study streaks, and score trends over time',
     ])}
 
@@ -314,7 +314,7 @@ export async function sendDripEmail6(email: string, name?: string | null) {
     ${li([
       '400 original flashcards for TMC - clinically focused',
       '30 timed mini exams - 20 questions each',
-      '3 full-length simulations - timed to match the real NBRC exam',
+      '3 full-length simulations - timed to build exam-day stamina',
       'Detailed explanations for every answer, correct and wrong',
       'Progress tracking and study streaks',
     ])}
@@ -357,7 +357,7 @@ export async function sendUpgradeThankYouEmail(email: string, planLabel: string,
     ${li([
       '<strong style="color:#111;">400 original flashcards for TMC</strong> - clinically focused, not textbook definitions',
       '<strong style="color:#111;">30 timed mini exams</strong> - 20 questions each, under real time pressure',
-      '<strong style="color:#111;">3 full-length exam simulations</strong> - timed to match the real NBRC format',
+      '<strong style="color:#111;">3 full-length exam simulations</strong> - timed to build exam-day stamina',
       '<strong style="color:#111;">Progress tracking</strong> - study streaks, score trends, and weak topic identification',
     ])}
     ${h2('What to do right now')}

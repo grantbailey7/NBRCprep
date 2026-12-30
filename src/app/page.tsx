@@ -28,15 +28,15 @@ export const metadata: Metadata = {
 const HOMEPAGE_FAQ = [
   {
     question: 'How hard is the TMC exam?',
-    answer: 'The TMC (Therapist Multiple-Choice) exam is considered moderately difficult. It has 160 questions (140 scored, 20 pretest) covering patient assessment, airway management, ventilator management, and pharmacology. The national pass rate is around 90% for first-time test-takers from accredited programs, but thorough preparation is essential.',
+    answer: 'The TMC (Therapist Multiple-Choice) exam is considered moderately difficult. It has 160 questions (140 scored, 20 pretest) covering patient assessment, airway management, ventilator management, and pharmacology. The NBRC publishes its own pass-rate data on nbrc.org, and thorough preparation is essential.',
   },
   {
     question: 'How many questions are on the NBRC exam?',
-    answer: 'The TMC exam has 160 multiple-choice questions (140 scored). The Clinical Simulation Exam (CSE) for RRT has 22 clinical scenarios. Specialty exams vary: NPS has 115 questions, ACCS has 115, SDS has 135, CPFT has 200, and RPFT has 200.',
+    answer: 'The TMC exam has 160 multiple-choice questions (140 scored). The Clinical Simulation Exam (CSE) for RRT has 22 clinical problems. Specialty exams are multiple-choice: NPS and ACCS have 170 items each, SDS has 180, and the pulmonary function exam (CPFT and RPFT) has 115. Starting in January 2027 the NBRC replaces the TMC and CSE with a single Respiratory Therapy exam of 185 items. Always confirm current details on nbrc.org.',
   },
   {
     question: 'What is a passing score on the TMC?',
-    answer: 'The TMC uses a scaled scoring system. A score at or above the CRT cut score earns the CRT credential. A higher score at or above the RRT cut score qualifies you to take the Clinical Simulation Exam (CSE) for the RRT credential. Exact cut scores are set by the NBRC and may be adjusted periodically.',
+    answer: 'The TMC uses a scaled scoring system. A score at or above the CRT cut score earns the CRT credential. A higher score at or above the RRT cut score qualifies you to take the Clinical Simulation Exam (CSE) for the RRT credential. Exact cut scores are set by the NBRC and may be adjusted periodically. From January 2027 a single Respiratory Therapy exam replaces the TMC and CSE, with a lower cut score for the CRT and a higher one for the RRT.',
   },
   {
     question: 'How long should I study for the NBRC?',
@@ -44,7 +44,7 @@ const HOMEPAGE_FAQ = [
   },
   {
     question: "What's the difference between CRT and RRT?",
-    answer: 'CRT (Certified Respiratory Therapist) and RRT (Registered Respiratory Therapist) are both earned through the TMC exam. A lower passing score earns the CRT credential, while a higher score qualifies you for the Clinical Simulation Exam (CSE). Passing the CSE earns the RRT credential, which is preferred by most employers.',
+    answer: 'CRT (Certified Respiratory Therapist) and RRT (Registered Respiratory Therapist) are both earned through the TMC exam. A lower passing score earns the CRT credential, while a higher score qualifies you for the Clinical Simulation Exam (CSE). Passing the CSE earns the RRT credential, which many employers prefer. From January 2027 a single Respiratory Therapy exam replaces the TMC and CSE.',
   },
   {
     question: 'What are the NBRC exams?',

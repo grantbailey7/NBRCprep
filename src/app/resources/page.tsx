@@ -57,7 +57,7 @@ const CATEGORIES = [
   {
     title: 'Exam Day Walkthroughs',
     href: '/exam-day',
-    description: 'Step-by-step guides for test day at Pearson VUE - what to expect, pacing, and anxiety management.',
+    description: 'Step-by-step guides for test day at the NBRC testing center: what to expect, pacing, and anxiety management.',
     count: 6,
   },
   {
